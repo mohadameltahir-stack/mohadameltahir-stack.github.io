@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>محمد آدم الطاهر عبدالكريم | الموقع الشخصي</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Tahoma,Arial,sans-serif;background:#0f172a;color:#e2e8f0;line-height:1.8}
+  header{text-align:center;padding:60px 20px;background:linear-gradient(135deg,#1e3a8a,#0f172a)}
+  header h1{font-size:2rem;color:#fff}
+  header p{color:#93c5fd;margin-top:10px}
+  header .mail{margin-top:8px;font-size:.95rem}
+  section{max-width:800px;margin:30px auto;padding:0 20px}
+  h2{color:#60a5fa;margin-bottom:12px;border-bottom:2px solid #1e3a8a;padding-bottom:6px}
+  .tags span{display:inline-block;background:#1e293b;border:1px solid #334155;padding:6px 14px;border-radius:20px;margin:4px}
+  .card{background:#1e293b;padding:16px;border-radius:12px;margin-bottom:12px}
+  a{color:#60a5fa}
+  footer{text-align:center;padding:30px;color:#64748b}
+</style>
+</head>
+<body>
+<header>
+  <h1>محمد آدم الطاهر عبدالكريم</h1>
+  <p>طالب في University of Lay Adventists of Kigali (UNILAK)</p>
+  <p class="mail"><a href="mailto:moh.adameltahir@gmail.com">moh.adameltahir@gmail.com</a></p>
+</header>
+
+<section>
+  <h2>نبذة عني</h2>
+  <p>أنا طالب أعمل على مشروع التخرج، أتعلم تطوير المواقع وأبني مشاريعي خطوة بخطوة.</p>
+</section>
+
+<section>
+  <h2>التعليم</h2>
+  <div class="card">University of Lay Adventists of Kigali (UNILAK)</div>
+</section>
+
+<section>
+  <h2>مهاراتي</h2>
+  <div class="tags">
+    <span>HTML</span><span>CSS</span><span>تعلّم مستمر</span>
+  </div>
+</section>
+
+<section>
+  <h2>مشاريعي</h2>
+  <div class="card">موقعي الشخصي: أول مشروع منشور لي على الإنترنت.</div>
+</section>
+
+<section>
+  <h2>التواصل</h2>
+  <p>البريد الإلكتروني: <a href="mailto:moh.adameltahir@gmail.com">moh.adameltahir@gmail.com</a></p>
+</section>
+
+<footer>© 2026 محمد آدم الطاهر عبدالكريم</footer>
+</body>
+</html>
